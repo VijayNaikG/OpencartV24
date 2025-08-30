@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Extra logging related to initialization of Log4j. 
+ Set to debug or trace if log4j initialization is failing. -->
+ 
+ <Configuaution status="warn">
+    
+    
+    <Properties>
+         <Property name="basePath">./logs</Property>
+     </Properties>
+         <Appenders>
+    	<!-- Console appender configuration -->
+        <Console name="console" target="SYSTEM_OUT">
+            <PatternLayout
+                pattern="%d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n" />
+        </Console>
+        
+        <RollingFile name="File"
+			fileName="${basePath}/automation.log"
+			filePattern="${basePath}/automation-%d{yyyy-MM-dd}.log">
+			<PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5levels %logger{36} - %msg%n"/>
+			<policies>
+			<SizeBasedTriggeringPolicy size="5MB" />
+			</policies>
+        </RollingFile	>
+    </Appenders>
+    <Loggers>
+    	<!-- Root logger referring to console appender -->
+        <Root level="Info" >
+            <AppenderRef ref="File" />
+        </Root>
+    </Loggers>
+</Configuaution>

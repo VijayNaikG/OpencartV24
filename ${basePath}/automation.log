@@ -1,0 +1,4 @@
+2025-08-19 17:28:24.260 [main] INFO s org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\HP\Documents\MyWorkPlace\OpencartV24\master.xml
+
+2025-08-19 17:28:26.329 [main] INFO s testCase.TC002_LoginPage - **** Starting of TC001_AccountRegistrationTest ****
